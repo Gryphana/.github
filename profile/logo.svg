@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:svg="http://www.w3.org/2000/svg"
+     version="1.1"
+     width="1024" height="1024"
+     viewBox="0 0 1024 1024">
+ <defs>
+	<linearGradient id="gradient1" x1="120" y1="360" x2="980" y2="50" gradientUnits="userSpaceOnUse">
+	  <stop offset="0%" stop-color="#020D1A" />
+      <stop offset="25%" stop-color="#062846" />
+      <stop offset="55%" stop-color="#005C8A" />
+      <stop offset="82%" stop-color="#00A3C4" />
+      <stop offset="100%" stop-color="#52F0EC" />
+	</linearGradient>
+	<linearGradient id="gradient2" x1="535" y1="894" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+	  <stop offset="0%" stop-color="#020D1A" />
+      <stop offset="25%" stop-color="#062846" />
+      <stop offset="55%" stop-color="#005C8A" />
+      <stop offset="82%" stop-color="#00A3C4" />
+      <stop offset="100%" stop-color="#52F0EC" />
+	</linearGradient><linearGradient id="gradient3" x1="940" y1="150" x2="570" y2="980" gradientUnits="userSpaceOnUse">
+	  <stop offset="0%" stop-color="#051329" />
+      <stop offset="28%" stop-color="#0D3356" />
+      <stop offset="60%" stop-color="#0075A2" />
+      <stop offset="85%" stop-color="#00C2D1" />
+      <stop offset="100%" stop-color="#A1FFFA" />
+	</linearGradient>
+</defs>
+  <path id="path3" style="fill: url(#gradient1);"
+        d="M 126.88,279.39
+           C 321.77,207.29 709.46,105.38 1022.73,40.04
+             1005.09,56.80 652.71,317.28 652.01,315.83
+             600.39,334.24 407.34,370.79 407.34,370.79
+             407.34,370.79 126.88,279.39 126.88,279.39 Z"/>
+  <path id="path1" style="fill: url(#gradient2);"
+        d="M 1.03,274.80
+           C 103.64,305.41 317.02,381.09 384.64,409.12
+             468.24,499.21 497.39,538.08 533.85,587.49
+             533.85,587.49 535.33,891.03 535.33,891.03
+             535.33,891.03 1.03,274.80 1.03,274.80 Z"/>
+  <path id="path2" style="fill: url(#gradient3);"
+        d="M 940.17,148.77
+           C 921.36,161.87 722.65,314.36 679.70,351.99
+             666.38,377.11 605.58,520.07 578.04,584.56
+             578.04,584.56 570.00,995.80 570.00,995.80
+             824.04,516.92 863.80,460.21 940.17,148.77 Z"/>
+</svg>
